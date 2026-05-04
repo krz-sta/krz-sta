@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a **Computer Science** student at **Polish Naval Academy** and an aspiring Software Developer currently exploring Java and looking for an intership to apply my academic and personal project knowledge to real-world tasks and contribute to building scalable solutions within an experienced development team.
+I'm a **Computer Science** student at **Polish Naval Academy** and an aspiring Software Developer looking for an intership to apply my academic and personal project knowledge to real-world tasks and contribute to building scalable solutions within an experienced development team.
 
 
 # 💻 Previous Experience With:
